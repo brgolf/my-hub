@@ -2,6 +2,18 @@
   "date": null,
   "videos": [
     {
+      "id": "7bciw6erie8",
+      "title": "골프 클럽 피팅 체험과 맞춤 클럽의 차이",
+      "views": 346375,
+      "fitting": true
+    },
+    {
+      "id": "wLh00NmOJE4",
+      "title": "클럽 피팅 비교: 피팅 방식에 따라 달라지는 결과",
+      "views": 143800,
+      "fitting": true
+    },
+    {
       "id": "KIpiwDQEwns",
       "title": "타이거 우즈 PGA 투어 명장면",
       "views": 5027524
@@ -50,16 +62,6 @@
       "id": "CU5gTfg_8hI",
       "title": "임진한의 아이언 정타를 위한 두 가지 방법",
       "views": 207535
-    },
-    {
-      "id": "vFTRNdYrirM",
-      "title": "2024 PGA 투어 베스트 샷",
-      "views": 203573
-    },
-    {
-      "id": "IWh0SBRCMBI",
-      "title": "로리 매킬로이 PGA 투어 명장면",
-      "views": 101210
     }
   ]
 }
