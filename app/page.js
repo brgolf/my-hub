@@ -6,12 +6,15 @@ import GolfVideos from './golf-videos'
 import DongnaeVisitors from './dongnae-visitors'
 
 const storageKey = 'my-hub-v1'
+const autosites = { id: 'autosites', name: 'Autosites', url: 'https://autosites-jd3d.vercel.app/' }
 const initial = {
   links: [
     { id: 'github', name: 'GitHub', url: 'https://github.com/' },
     { id: 'calendar', name: 'Google Calendar', url: 'https://calendar.google.com/' },
     { id: 'notion', name: 'Notion', url: 'https://www.notion.so/' },
+    autosites,
   ],
+  autositesAdded: true,
   tasks: [],
   memo: '',
 }
@@ -29,7 +32,14 @@ export default function Home() {
     try {
       const saved = JSON.parse(localStorage.getItem(storageKey))
       if (Array.isArray(saved?.links) && Array.isArray(saved.tasks) && typeof saved.memo === 'string') {
-        setData(saved)
+        const alreadyAdded = saved.autositesAdded || saved.links.some(link =>
+          link.id === autosites.id || /^https?:\/\/autosites-jd3d\.vercel\.app\/?$/i.test(link.url)
+        )
+        setData({
+          ...saved,
+          autositesAdded: true,
+          links: alreadyAdded ? saved.links : [...saved.links, autosites],
+        })
       }
     } catch {
       setMessage('저장된 데이터를 읽을 수 없습니다.')
