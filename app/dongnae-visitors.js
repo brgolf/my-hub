@@ -46,7 +46,7 @@ export default function DongnaeVisitors() {
 
   return (
     <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
-      <Summary label="동래 홈페이지 방문자" counts={dongnae} loading={dongnae === undefined} />
+      <Summary label="busanfitting.com 방문자" href="https://www.busanfitting.com/" counts={dongnae} loading={dongnae === undefined} />
       {blogs.map(blog => (
         <Summary key={blog.id} label={blog.label} href={blog.href} counts={blogCounts?.[blog.id]} loading={blogCounts === undefined} />
       ))}
